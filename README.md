@@ -1,0 +1,1 @@
+This countdown time can be used in online exams, or tests.
